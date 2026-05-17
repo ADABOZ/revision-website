@@ -1,0 +1,10 @@
+{
+  "name": "ReviseGCSE",
+  "short_name": "ReviseGCSE",
+  "description": "Smart GCSE revision with practice questions and XP rewards",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#6366f1",
+  "icons": []
+}
